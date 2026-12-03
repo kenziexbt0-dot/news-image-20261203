@@ -1,0 +1,448 @@
+{
+ "also_on": [
+  {
+   "headline": "Spotify Wrapped crowns Bad Bunny most-streamed a fifth time",
+   "n": 14,
+   "region": "Americas",
+   "source": "Spotify"
+  },
+  {
+   "headline": "UK probes suspected AI cyberattack on pensions department",
+   "n": 15,
+   "region": "Europe",
+   "source": "Morning Briefing"
+  },
+  {
+   "headline": "CISA orders agencies to patch an exploited file-server flaw",
+   "n": 16,
+   "region": "Americas",
+   "source": "CISA"
+  },
+  {
+   "headline": "Norway's governing party ousts the Nobel Peace Prize chair",
+   "n": 17,
+   "region": "Europe",
+   "source": "Morning Briefing"
+  },
+  {
+   "headline": "Malaysia's ex-PM Muhyiddin acquitted of sedition after pardon",
+   "n": 18,
+   "region": "Asia",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Serbia's Russian-owned NIS seeks a new US sanctions waiver",
+   "n": 19,
+   "region": "Europe",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Japan's services growth slows to a six-month low; PMI 50.9",
+   "n": 20,
+   "region": "Asia",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Walmart names Rohit Bhagat as Flipkart's new chief executive",
+   "n": 21,
+   "region": "Asia",
+   "source": "Bloomberg"
+  },
+  {
+   "headline": "China forms a state specialty-chemicals firm in materials push",
+   "n": 22,
+   "region": "Asia",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Argentina told to limit golden passports to Schengen applicants",
+   "n": 23,
+   "region": "Americas",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Israel's government-formation clock ticks down amid feud",
+   "n": 24,
+   "region": "Middle East",
+   "source": "Morning Briefing"
+  },
+  {
+   "headline": "Israeli forces open West Bank operation after church attacks",
+   "n": 25,
+   "region": "Middle East",
+   "source": "Hansen Intel"
+  },
+  {
+   "headline": "Gaza storm submerges 20,000 shelters for displaced families",
+   "n": 26,
+   "region": "Middle East",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Trump opens Syria to US military assistance",
+   "n": 27,
+   "region": "Middle East",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Xi says China will deepen ties on a 'momentous' Kim visit",
+   "n": 28,
+   "region": "Asia",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "UK sanctions trail Russia into space over Starlink response",
+   "n": 29,
+   "region": "Europe",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Iran evades US sanctions by smuggling oil via Iraq, Caspian",
+   "n": 30,
+   "region": "Middle East",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Tehran threatens to shut oil channel as Hormuz strains rise",
+   "n": 31,
+   "region": "Middle East",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Over 350 civilians killed in DR Congo's east in three months",
+   "n": 32,
+   "region": "Africa",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Slovakia evacuates Roma settlement after deadly fire",
+   "n": 33,
+   "region": "Europe",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Baghdad and federal government agree on oil, borders",
+   "n": 34,
+   "region": "Middle East",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Germany weighs Georgia as route to deport 13,000 Russians",
+   "n": 35,
+   "region": "Europe",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "Moscow fines Valve $72,000 in first penalty over Counter-Strike",
+   "n": 36,
+   "region": "Europe",
+   "source": "joyofgreen.eu"
+  },
+  {
+   "headline": "PNG parliament rejects Bougainville's independence bid",
+   "n": 37,
+   "region": "Oceania",
+   "source": "Hansen Intel"
+  },
+  {
+   "headline": "Man Utd lose third straight; worst start by a boss in 105 years",
+   "n": 38,
+   "region": "Europe",
+   "source": "BBC Sport"
+  }
+ ],
+ "claim_legend": "C = CONFIRMED (2+ outlets) · O = OFFICIAL (official statement) · R = REPORTED (one outlet) · CL = CLAIM (one party's claim)",
+ "date": "Thursday 3 December 2026",
+ "date_check": [
+  "Warren Buffett, 96, dies — 1 Dec (Berkshire Hathaway)",
+  "Michael Caine, 93, dies — 1 Dec (family statement)",
+  "Epstein bill passes the US Senate unanimously — 2 Dec (CNN)",
+  "Champions League matchday 5 results — 2 Dec",
+  "Reuters poll: Fed to hike on 9 Dec — published 2 Dec",
+  "US private jobs rise 76,000 (ADP) — 2 Dec",
+  "Not yet news: Gambia votes Sat 6 Dec · US jobs report Fri 4 Dec · Fort Hood execution set for 5 Dec"
+ ],
+ "featured": [
+  {
+   "claim": "CONFIRMED",
+   "dx": 0,
+   "dy": 0,
+   "field": "War",
+   "headline": "Russian strikes kill 25 in Ukraine and hit Kyiv's German embassy",
+   "icon": "burst",
+   "lat": 50.45,
+   "lon": 30.52,
+   "n": 1,
+   "region": "Europe",
+   "source": "BBC / Reuters",
+   "summary": "Russian strikes killed at least 25 across Ukraine on Thursday, six at a bus station in Kharkiv. The German embassy was damaged as the US warned the war risks spreading."
+  },
+  {
+   "claim": "CONFIRMED",
+   "dx": -13,
+   "dy": -9,
+   "field": "Tech",
+   "headline": "Nvidia's Huang grilled by Senate as chips reach China",
+   "icon": "chip",
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 2,
+   "region": "Americas",
+   "source": "Reuters / Al Jazeera",
+   "summary": "Huang told the Senate Nvidia sold no restricted chips to buyers it believed would divert them to China. He admitted its chips had still reached China despite export controls."
+  },
+  {
+   "claim": "OFFICIAL",
+   "dx": 0,
+   "dy": 0,
+   "field": "Disaster",
+   "headline": "Nepal declares 3,915 flood missing dead; toll jumps to 5,366",
+   "icon": "mountain",
+   "lat": 27.7,
+   "lon": 85.3,
+   "n": 3,
+   "region": "Asia",
+   "source": "AP / AFP",
+   "summary": "Nepal declared dead 3,915 people missing since August's glacial flood, including 623 foreigners. The toll rises to 5,366, with rebuilding put at $4.8bn."
+  },
+  {
+   "claim": "REPORTED",
+   "dx": 0,
+   "dy": 0,
+   "field": "Migration",
+   "headline": "More than 100 feared dead as migrant boat sinks off Mauritania",
+   "icon": "boat",
+   "lat": 18.1,
+   "lon": -15.9,
+   "n": 4,
+   "region": "Africa",
+   "source": "Al Jazeera",
+   "summary": "Over 100 people are feared dead after a migrant boat sank off Mauritania on Thursday. It is among the deadliest migrant tragedies off West Africa this year."
+  },
+  {
+   "claim": "CONFIRMED",
+   "dx": 0,
+   "dy": 0,
+   "field": "Energy",
+   "headline": "Houthi missile debris injures four in Riyadh as Brent tops $95",
+   "icon": "missile",
+   "lat": 24.7,
+   "lon": 46.7,
+   "n": 5,
+   "region": "Middle East",
+   "source": "Al Jazeera / Reuters",
+   "summary": "Debris from a Houthi missile intercepted over Riyadh injured four on Thursday. Gulf shipping attacks lifted Brent to $95.37, its third straight daily rise."
+  },
+  {
+   "claim": "OFFICIAL",
+   "dx": 0,
+   "dy": 0,
+   "field": "Business",
+   "headline": "Indonesia to slash state firms from 1,000 to 70 by 2027",
+   "icon": "building",
+   "lat": -6.2,
+   "lon": 106.8,
+   "n": 6,
+   "region": "Asia",
+   "source": "Reuters",
+   "summary": "President Prabowo said Indonesia will close about 1,000 state firms and keep around 70 by next year. Fund Danantara manages about $1 trillion in state assets."
+  },
+  {
+   "claim": "REPORTED",
+   "dx": 0,
+   "dy": 0,
+   "field": "Cyber",
+   "headline": "Canada takes export-permit system offline after AI-driven cyberattack",
+   "icon": "shield",
+   "lat": 45.4,
+   "lon": -75.7,
+   "n": 7,
+   "region": "Americas",
+   "source": "Morning Briefing",
+   "summary": "Canada took its export-permit system offline after an AI-driven cyberattack on Thursday. It is among several suspected AI-powered intrusions this week."
+  },
+  {
+   "claim": "OFFICIAL",
+   "dx": -13,
+   "dy": 7,
+   "field": "Tech",
+   "headline": "Google launches Gemini 4 Live, real-time AI three times faster",
+   "icon": "spark",
+   "lat": 37.4,
+   "lon": -122.1,
+   "n": 8,
+   "region": "Americas",
+   "source": "Morning Briefing",
+   "summary": "Google launched Gemini 4 Live on Thursday, promising real-time AI three times faster. China's AI labs were already racing to distil the newest models."
+  },
+  {
+   "claim": "CONFIRMED",
+   "dx": 13,
+   "dy": -7,
+   "field": "Markets",
+   "headline": "Salesforce slides 10% as its AI bet shows cracks",
+   "icon": "chart",
+   "lat": 37.8,
+   "lon": -122.4,
+   "n": 9,
+   "region": "Americas",
+   "source": "Newsquawk",
+   "summary": "Salesforce fell 10% on Thursday after its Agentforce outlook disappointed, despite growing use of the AI agents. The slide dragged software stocks lower."
+  },
+  {
+   "claim": "REPORTED",
+   "dx": 13,
+   "dy": -3,
+   "field": "Law",
+   "headline": "US Supreme Court appears divided over state assault-weapons bans",
+   "icon": "scales",
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 10,
+   "region": "Americas",
+   "source": "Morning Briefing / Reuters",
+   "summary": "The US Supreme Court appeared divided over whether states may ban assault-style rifles. The justices signalled scepticism, with no ruling expected for months."
+  },
+  {
+   "claim": "REPORTED",
+   "dx": 0,
+   "dy": 11,
+   "field": "Law",
+   "headline": "Epstein files bill awaits Trump's signature as DOJ pushes back",
+   "icon": "document",
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 11,
+   "region": "Americas",
+   "source": "Reuters / CNN",
+   "summary": "The Epstein files bill sat on Trump's desk on Thursday, a day after the Senate passed it unanimously. The Justice Department called it deeply flawed."
+  },
+  {
+   "claim": "OFFICIAL",
+   "dx": 0,
+   "dy": 0,
+   "field": "War",
+   "headline": "UN finds evidence of Israeli war crimes in Lebanon",
+   "icon": "globe",
+   "lat": 33.9,
+   "lon": 35.5,
+   "n": 12,
+   "region": "Middle East",
+   "source": "United Nations",
+   "summary": "The UN found evidence of Israeli war crimes and possible crimes against humanity in Lebanon on Thursday. The findings add to pressure over Israel's conduct."
+  },
+  {
+   "claim": "CONFIRMED",
+   "dx": 0,
+   "dy": 0,
+   "field": "Diplomacy",
+   "headline": "UAE quits Sudan Quad over split on ending the war",
+   "icon": "flags",
+   "lat": 24.5,
+   "lon": 54.4,
+   "n": 13,
+   "region": "Middle East",
+   "source": "Hansen Intel",
+   "summary": "The UAE withdrew on Thursday from the Sudan Quad, the group working to end Sudan's war. It cited differences over how to resolve the conflict."
+  }
+ ],
+ "masthead": "THURSDAY 3 DECEMBER 2026",
+ "numbers": [
+  {
+   "label": "killed in Ukraine strikes",
+   "value": "25"
+  },
+  {
+   "label": "Nepal's flood death toll",
+   "value": "5,366"
+  },
+  {
+   "label": "feared dead off Mauritania",
+   "value": "100+"
+  },
+  {
+   "label": "Brent crude a barrel",
+   "value": "$95.37"
+  },
+  {
+   "label": "Japan services PMI, Nov",
+   "value": "50.9"
+  },
+  {
+   "label": "Salesforce's slide",
+   "value": "10%"
+  }
+ ],
+ "regions": [
+  {
+   "color": "#2563eb",
+   "count": 9,
+   "name": "Americas"
+  },
+  {
+   "color": "#16a34a",
+   "count": 9,
+   "name": "Europe"
+  },
+  {
+   "color": "#d97706",
+   "count": 7,
+   "name": "Asia"
+  },
+  {
+   "color": "#dc2626",
+   "count": 10,
+   "name": "Middle East"
+  },
+  {
+   "color": "#7c3aed",
+   "count": 2,
+   "name": "Africa"
+  },
+  {
+   "color": "#0891b2",
+   "count": 1,
+   "name": "Oceania"
+  }
+ ],
+ "stats": "38 STORIES · 6 REGIONS · 13 FIELDS · EVERY ONE FROM THURSDAY 3 DECEMBER 2026",
+ "subhead": [
+  "KYIV UNDER FIRE — Russian strikes kill 25 and damage the German embassy",
+  "HUANG GRILLED — Nvidia chief faces the Senate over chips reaching China",
+  "NEPAL'S TOLL JUMPS — 3,915 flood missing declared dead; toll now 5,366"
+ ],
+ "timeline": [
+  {
+   "text": "Japan services PMI 50.9, a six-month low",
+   "time": "00:35"
+  },
+  {
+   "text": "Gold slips below $3,700 as Fed hike bets build",
+   "time": "04:33"
+  },
+  {
+   "text": "Prabowo: Indonesia to cut state firms to 70",
+   "time": "05:13"
+  },
+  {
+   "text": "Malaysia's ex-PM Muhyiddin acquitted",
+   "time": "06:36"
+  },
+  {
+   "text": "Serbia's NIS seeks a new US sanctions waiver",
+   "time": "08:50"
+  },
+  {
+   "text": "Nepal declares 3,915 flood missing dead",
+   "time": "10:03"
+  },
+  {
+   "text": "Argentina told to limit golden passports",
+   "time": "10:08"
+  },
+  {
+   "text": "Huang testifies to the US Senate",
+   "time": "15:00"
+  }
+ ]
+}

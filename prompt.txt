@@ -1,0 +1,17 @@
+Build a one-page newspaper image summing up Thursday 3 December 2026's
+world news, following the winner pattern from the 24 November round:
+date as masthead, 3 top headlines, region bar summing to 38 stories,
+UTC timeline, IN NUMBERS, 13 numbered featured cards with coded
+illustrations + claim labels + per-item sources, ALSO ON list 14-38,
+world map with pins 1-13, markets box (dollar index above 105, Brent
+$95.37, gold below $3,700, Bitcoin -10%), DATE CHECK footer. 38 stories,
+all verified as 3 December 2026 news; exclude 1 December stories
+(Buffett dies at 96, Caine dies at 93), 2 December stories (Epstein bill
+passes Senate, Champions League results, Fed hike poll, ADP jobs +76k),
+and not-yet news (Gambia votes 6 Dec, US jobs report 4 Dec, Fort Hood
+execution 5 Dec). Render deterministically with draw.py (Pillow) from
+stories.json; main.ts copies entry.png byte-for-byte to
+$MAKEFUN_OUTPUT_DIR. Lead story: Russian strikes kill 25 across Ukraine
+and damage the German embassy in Kyiv. Verified 3 Dec 2026: draw.py 2x
+byte-identical, main.ts 2x byte-identical, zero overflow warnings,
+visual check passed.
